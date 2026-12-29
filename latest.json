@@ -1,0 +1,11 @@
+{
+  "version": "1.2.0",
+  "notes": "LASSO updates itself: A new version downloads quietly and installs while LASSO is closed, or when you press Update now. Your data stays.\nThis page: It appears once after every update, so you know what is new, what changed and what was fixed.\nSettings, General: Shows your version, looks for a newer one, and keeps this list.",
+  "pub_date": "2026-12-29T06:52:21Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4ckQ2VmtmeEdwOG4zd1VrVUd5dWNINUNoQk55ckhVQm04N09nYThHdkJWaElmcXVLcFZpc2NPd1VNTlAvbUt5Wm9GRUd5V1J2dmVBQjVMVDVNdVdqSUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTI3MTM2CWZpbGU6TEFTU09fMS4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuMi4wCjhCNjBlT0l4OUh4cS9xUzJ6K1hBU0JiMUVRaEI5MUR4V1UrMTNIblNTTjVzek80dXBkUUQrR3N0WEY1dzh2UWZBRXVEWDF6NHBKQi96M3hLNE84cEFnPT0K",
+      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.2.0-setup.exe"
+    }
+  }
+}
