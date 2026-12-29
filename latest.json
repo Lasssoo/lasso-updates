@@ -1,11 +1,11 @@
 {
-  "version": "1.5.0",
-  "notes": "LASSO in Arabic: Every section, the exercises and the recipes, from right to left. Settings, General, Language. You can go back to English at any time.\nA new icon, and four more: Sunrise is the icon of LASSO now. First light, Arabia, Glass and Aurora are in Settings, Appearance.",
-  "pub_date": "2026-12-29T17:43:05Z",
+  "version": "1.8.0",
+  "notes": "Dayprint: A photo and a few words for every day, and the whole month in one look. A new section, below Finance. ‖ Dayprint: صورة وكلمتين عن كل يوم، والشهر كامل قدامك في نظرة وحدة. قسم جديد تحت المالية.\nPhotos straight from your phone: Scan the code, take a photo, and it lands in its day. Same Wi-Fi, nothing to install on the phone. ‖ الصور من الجوال على طول: امسح الباركود وصوّر، والصورة توصل ليومها. على نفس الواي فاي، وبدون تنزيل أي شيء في الجوال.\nOnly on your PC: Photos are encrypted on the way and on your PC, and where they were taken is left out. ‖ على جهازك فقط: الصور مشفرة في الطريق وعلى جهازك، ومكان التصوير ينحذف منها.",
+  "pub_date": "2026-12-29T23:06:20Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4ckUvTGdWY0l2NTVtQ1g5UDY3akpGQk1CaU5ZVW1xK3ZXc1VMWmpSY3ZxM1IrTkVjT2szSTNTNStWb2NBM2dEY3NCUDBpNldGSlZJMnRsM3hTWVF1blFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2MTc3CWZpbGU6TEFTU09fMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCnUxNERiZnhoUExLOW5kQ1BZNW1mc0crUmx0bnVXdkR1TUJnRWk1RlE2Y0l2V1NYbnljdU5vVzl4ZUVvZXBxbXliY1hjcW5oWDEvVWdPd1V5cHF4eEJRPT0K",
-      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.5.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4ckpTcXVSR3pzSTNkZGlrdzRvT0RNa2N5OW1pRkVZczlSa3Z6bUV1Z2tZdHBuMkpiSFFUOUJQTlQxSmFmS0dKRlNkNFdYckU0TGVSRlVVOTRHWFNkMVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg1NTEyCWZpbGU6TEFTU09fMS44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOC4wCjNjRENaV05QaWs1MFZDN2Q0RWZTc3dPQmwvY0ZvbVdLZjhuV25RMUdGT2Q3eXMyMU9IUW5DejVUNDBiSTFBY2szZW4zb3NjenlFRGE3bGc0M0RsRkJBPT0K",
+      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.8.0-setup.exe"
     }
   }
 }
