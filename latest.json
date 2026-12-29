@@ -1,11 +1,11 @@
 {
-  "version": "1.4.0",
-  "notes": "Syllabus files: Give the Academic Calendar the syllabus of every course, all at once. It reads them on this PC and adds the exams, quizzes and deadlines by itself. It asks you only about dates that are not clear.\nMonth in the Academic Calendar: It shows what your General Calendar has, with Ramadan, the Eids and your own events, and your exams on top. Nothing from the university appears in the General Calendar.\nWeekly plans: A quiz that is only written beside a week is found too, and you pick its day.\nDragging on Windows: Files can be dropped into LASSO, and meals can be dragged in Kitchen.",
-  "pub_date": "2026-12-29T13:02:04Z",
+  "version": "1.5.0",
+  "notes": "LASSO in Arabic: Every section, the exercises and the recipes, from right to left. Settings, General, Language. You can go back to English at any time.\nA new icon, and four more: Sunrise is the icon of LASSO now. First light, Arabia, Glass and Aurora are in Settings, Appearance.",
+  "pub_date": "2026-12-29T17:43:05Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4cktiLy9IbUZ1elkyVGw5WFM4RC95alg4ZU1lQ1UyMWJhaGVEdUdQdi9QOTNkUHp4Y0RtUHdEUW5jR1BUU0JmY0lya1YwTTNEMkkrTVhHUmZPMmJ5MGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ5MTk3CWZpbGU6TEFTU09fMS40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNC4wCk83NXhIVnFoRUlZV3A1UStvUlY2N3FWN3kvZHZnQXFCcjl2NVZaS3RLUWlTN05TN3ZvZEFXK2VQWWxFSFV5Y01UMTJ5NGZRUlRFeE5nVzZtNk9xWUJ3PT0K",
-      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.4.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4ckUvTGdWY0l2NTVtQ1g5UDY3akpGQk1CaU5ZVW1xK3ZXc1VMWmpSY3ZxM1IrTkVjT2szSTNTNStWb2NBM2dEY3NCUDBpNldGSlZJMnRsM3hTWVF1blFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTY2MTc3CWZpbGU6TEFTU09fMS41LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuNS4wCnUxNERiZnhoUExLOW5kQ1BZNW1mc0crUmx0bnVXdkR1TUJnRWk1RlE2Y0l2V1NYbnljdU5vVzl4ZUVvZXBxbXliY1hjcW5oWDEvVWdPd1V5cHF4eEJRPT0K",
+      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.5.0-setup.exe"
     }
   }
 }
