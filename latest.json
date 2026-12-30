@@ -1,11 +1,11 @@
 {
-  "version": "1.8.0",
-  "notes": "Dayprint: A photo and a few words for every day, and the whole month in one look. A new section, below Finance. ‖ Dayprint: صورة وكلمتين عن كل يوم، والشهر كامل قدامك في نظرة وحدة. قسم جديد تحت المالية.\nPhotos straight from your phone: Scan the code, take a photo, and it lands in its day. Same Wi-Fi, nothing to install on the phone. ‖ الصور من الجوال على طول: امسح الباركود وصوّر، والصورة توصل ليومها. على نفس الواي فاي، وبدون تنزيل أي شيء في الجوال.\nOnly on your PC: Photos are encrypted on the way and on your PC, and where they were taken is left out. ‖ على جهازك فقط: الصور مشفرة في الطريق وعلى جهازك، ومكان التصوير ينحذف منها.",
-  "pub_date": "2026-12-29T23:06:20Z",
+  "version": "1.8.1",
+  "notes": "Syllabus tables: Tables with several lines in one cell are read cell by cell now, so an exam stays in its own week. Give LASSO the same file again to correct the dates. ‖ جداول السلبس: الجدول اللي في خاناته أكثر من سطر صار ينقرأ خانة خانة، فيبقى الاختبار في أسبوعه الصحيح. تُصحَّح المواعيد بإضافة نفس الملف مرة ثانية.\nThe weekly plan and the grades agree: An exam that is written in both tables is one exam, with the exact day and its share of the grade. ‖ خطة الأسابيع وجدول الدرجات: الاختبار المكتوب في الجدولين صار اختبارًا واحدًا، بيومه الدقيق ودرجته.\nPlaces for what is not announced: “4 Quizzes, to be announced” becomes Quiz 1 to Quiz 4. Pick the day when you know it, and it goes on the calendar at once. ‖ خانات لما لم يُعلن بعد: «4 كويزات، يُعلن لاحقًا» تصير كويز 1 إلى كويز 4. وعند معرفة الموعد يُختار اليوم، وينزل في التقويم مباشرة.",
+  "pub_date": "2026-12-30T00:08:22Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4ckpTcXVSR3pzSTNkZGlrdzRvT0RNa2N5OW1pRkVZczlSa3Z6bUV1Z2tZdHBuMkpiSFFUOUJQTlQxSmFmS0dKRlNkNFdYckU0TGVSRlVVOTRHWFNkMVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg1NTEyCWZpbGU6TEFTU09fMS44LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOC4wCjNjRENaV05QaWs1MFZDN2Q0RWZTc3dPQmwvY0ZvbVdLZjhuV25RMUdGT2Q3eXMyMU9IUW5DejVUNDBiSTFBY2szZW4zb3NjenlFRGE3bGc0M0RsRkJBPT0K",
-      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.8.0-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTaTJLdllBQ3U4ck1UMEsvV0RiazQwQmRkWHN5SXlRZDV6RHJnQVhqNTZ1elFyd2VXY0NSWTU1RGFyUkxCalRaTHZlYXJldFhZalFacXJEa0dRVzk3VzVGNkZpNXd6dkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg4OTU0CWZpbGU6TEFTU09fMS44LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjEuOC4xCk1EMGJ6QUJHblJibUNOZkhlMUxZdE5TYVN6SFpoY3pkUUIxUSt4MVh5aWVucGlkQVM0MXZ5M1psQTNTUEJsMHF6SFcrK29sVkRQNjZ4ZnRKTXFEVEN3PT0K",
+      "url": "https://raw.githubusercontent.com/Lasssoo/lasso-updates/main/LASSO-1.8.1-setup.exe"
     }
   }
 }
